@@ -1,2 +1,6 @@
 CppTemplateProject/
 temp/
+
+.vscode/
+
+rooster.exe
